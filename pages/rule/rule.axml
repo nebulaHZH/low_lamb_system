@@ -1,0 +1,52 @@
+<view>
+  <view>
+    <ant-container title="下肢康复训练规则库">
+      <view class="search-line">
+        <view class="input-group">
+          <text class="input-label">肌力值</text>
+          <input
+            class="input-field"
+            type="digit"
+            style="height: 40px;"
+            placeholder="请输入肌力值"
+            value="{{myogenicForce}}"
+            onInput="onInputMyogenicForce"
+          />
+        </view>
+      
+        <view class="input-group">
+          <text class="input-label">肌电信号</text>
+          <input
+            class="input-field"
+            type="digit"
+            style="height: 40px;"
+            placeholder="请输入肌电信号数值"
+            value="{{emgSignal}}"
+            onInput="onInputEmgSignal"
+          />
+        </view>
+      
+        <view class="input-group">
+          <text class="input-label">人机交互力矩</text>
+          <input
+            class="input-field"
+            type="digit"
+            style="height: 40px;"
+            placeholder="请输入人机交互力矩"
+            value="{{interactionTorque}}"
+            onInput="onInputInteractionTorque"
+          />
+        </view>
+        <view class="action-line">
+          <ant-button type="default" style="width:40%" onTap="onSearch">查找</ant-button>
+          <ant-button type="text" style="width:40%" onTap="onSearch" >取消</ant-button>
+        </view>
+      </view>
+      <ant-table
+        className='ant-table'
+        dataSource="{{dataSource}}"
+        columns="{{columns}}"
+      />
+    </ant-container>
+  </view>
+</view>

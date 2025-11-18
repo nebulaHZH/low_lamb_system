@@ -1,0 +1,9 @@
+{
+  "usingComponents": {
+    "ant-button": "antd-mini/es/Button/index",
+    "ant-grid": "antd-mini/es/Grid/index",
+    "ant-container": "antd-mini/es/Container/index",
+    "f2": "@antv/my-f2"  
+  },
+  "styleIsolation": "apply-shared"
+}

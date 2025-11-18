@@ -1,0 +1,7 @@
+<!-- /pages/index/index.axml -->
+<view class="container">
+  <text class="title">卧床老人下肢康复评估</text>
+  <view class="button-wrapper">
+    <ant-button type="primary" onTap="handleConnect">蓝牙连接</ant-button>
+  </view>
+</view>

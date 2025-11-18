@@ -1,0 +1,10 @@
+{
+  "usingComponents": {
+    "ant-button": "antd-mini/es/Button/index",
+    "ant-container": "antd-mini/es/Container/index",
+    "ant-table": "antd-mini/es/Table/index",
+    "ant-input": "antd-mini/es/Input/index",
+     "ant-icon": "antd-mini/es/Icon/index"
+  },
+  "styleIsolation": "apply-shared"
+}

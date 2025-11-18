@@ -1,0 +1,52 @@
+<view class="page-container">
+  <!-- 操作按钮区 -->
+  <view class="button-wrapper">
+    <ant-button 
+      type="primary" 
+      onTap="startAnalysis" 
+      style="padding: 6 32rpx;">
+      开始分析
+    </ant-button>
+    <ant-button 
+      danger 
+      onTap="stopAnalysis" 
+      style="padding: 6 32rpx;">
+      停止分析
+    </ant-button>
+  </view>
+
+  <!-- 信号采集区 -->
+  <ant-container title="信号采集" class="section-container">
+    <view a:for="{{ signal }}" a:for-item="item" a:key="item.name" class="signal-item">
+      <text>{{ item.name }}:</text>
+      <text>{{ item.value }}单位</text>
+    </view>
+  </ant-container>
+
+  <!-- 结果分析区 -->
+  <ant-container title="结果分析" class="section-container">
+    <view class="result-row">
+      <text class="label">推荐当前结果：</text>
+      <text>{{ result }}</text>
+    </view>
+    <view class="result-row">
+      <text class="label">详细结果分析：</text>
+      <text>{{ description }}</text>
+    </view>
+  </ant-container>
+
+  <!-- 肌力值变化图表 -->
+  <ant-container title="肌力值变化" class="section-container chart-container">
+    <f2 class="f2-chart" id="strengthChart" onInit="onInitChart"></f2>
+  </ant-container>
+
+  <!-- 肌电信号变化图表 -->
+  <ant-container title="肌电信号变化" class="section-container chart-container">
+    <f2 class="f2-chart" id="emgChart" onInit="onInitChart"></f2>
+  </ant-container>
+
+  <!-- 人机交互力矩变化图表 -->
+  <ant-container title="人机交互力矩变化" class="section-container chart-container">
+    <f2 class="f2-chart" id="torqueChart" onInit="onInitChart"></f2>
+  </ant-container>
+</view>

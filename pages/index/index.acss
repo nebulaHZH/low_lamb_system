@@ -1,0 +1,23 @@
+/* /pages/index/index.acss */
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+  background-color: #f5f5f5;
+  padding: 0 40rpx;
+  box-sizing: border-box;
+}
+
+.title {
+  font-size: 32rpx;
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 80rpx;
+  text-align: center;
+}
+
+.button-wrapper {
+  width: 100%;
+}

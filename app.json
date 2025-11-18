@@ -1,0 +1,43 @@
+{
+  "pages": [
+    "pages/index/index",
+    "pages/run/index",
+    "pages/rule/rule"
+  ],
+  "window": {
+    "defaultTitle": "下肢康复评估"
+  },
+  "lazyCodeLoading": "renderedComponents",
+  "behavior": {
+    "requestReferrerStrategy": "page",
+    "requestReferrerStyle": "full",
+    "requestDefaultEnableCookie": true,
+    "connectSocketDefaultMultiple": true
+  },
+  "tabBar": {
+    "textColor": "#000000",
+    "selectedColor": "blue",
+    "backgroundColor": "",
+    "fontSize": "30px",
+    "items": [
+      {
+        "pagePath": "pages/index/index",
+        "name": "首页",
+        "activeIcon": "images/home.png",
+        "icon": "images/home_blank.png"
+      },
+      {
+        "pagePath": "pages/run/index",
+        "name": "运行",
+        "activeIcon": "images/run_blank.png",
+        "icon": "images/run.png"
+      },
+      {
+        "pagePath": "pages/rule/rule",
+        "name": "规则库",
+        "activeIcon": "images/rule.png",
+        "icon": "images/rule_blank.png"
+      }
+    ]
+  }
+}

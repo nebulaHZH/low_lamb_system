@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "@antv/my-f2": "^2.1.7",
+    "antd-mini": "^3.4.2"
+  }
+}
